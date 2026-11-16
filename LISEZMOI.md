@@ -31,12 +31,12 @@ Le rapport est rédigé en anglais. Un rapport complet est donné en exemple : [
 
 ## Téléchargement
 
-Allez sur la [**dernière version**](https://github.com/yrousselin/apex6-report/releases/latest) et téléchargez :
+Cliquez sur un nom de fichier pour le télécharger (les fichiers sont dans le dossier [downloads](downloads)) :
 
 | Système | Fichier | Remarques |
 |---|---|---|
-| **macOS** | `APEX6_Report.app.zip` | pour les Mac à processeur Apple Silicon (M1 et suivants) |
-| **Windows** | `APEX6_Report.exe` | Windows 64 bits |
+| **macOS** | [`APEX6_Report.app.zip`](https://github.com/yrousselin/apex6-report/raw/main/downloads/APEX6_Report.app.zip) | pour les Mac à processeur Apple Silicon (M1 et suivants) |
+| **Windows** | [`APEX6_Report.exe`](https://github.com/yrousselin/apex6-report/raw/main/downloads/APEX6_Report.exe) | Windows 64 bits |
 
 Il n'y a rien d'autre à installer.
 

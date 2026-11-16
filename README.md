@@ -31,12 +31,12 @@ See [example_report.txt](example_report.txt) for a complete report.
 
 ## Download
 
-Go to the [**latest release**](https://github.com/yrousselin/apex6-report/releases/latest) and download:
+Click a file name to download it (the files are in the [downloads](downloads) folder):
 
 | System | File | Notes |
 |---|---|---|
-| **macOS** | `APEX6_Report.app.zip` | for Macs with an Apple Silicon processor (M1 and later) |
-| **Windows** | `APEX6_Report.exe` | 64-bit Windows |
+| **macOS** | [`APEX6_Report.app.zip`](https://github.com/yrousselin/apex6-report/raw/main/downloads/APEX6_Report.app.zip) | for Macs with an Apple Silicon processor (M1 and later) |
+| **Windows** | [`APEX6_Report.exe`](https://github.com/yrousselin/apex6-report/raw/main/downloads/APEX6_Report.exe) | 64-bit Windows |
 
 Nothing else needs to be installed.
 
