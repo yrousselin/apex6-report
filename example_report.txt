@@ -1,0 +1,187 @@
+================================================================================
+SINGLE-CRYSTAL X-RAY DIFFRACTION - EXPERIMENTAL REPORT (Bruker APEX6 / SAINT)
+================================================================================
+  Sample ID                         : example
+  Sample created (APEX)             : 2026-09-22 15:33
+  Integration date (SAINT)          : 09/23/26 08:33:30 (MM/DD/YY)
+  Report generated                  : 2026-11-16 11:51
+  XML file                          : example.xml
+  LS file                           : cu_example_0m._ls
+  P4P file                          : cu_example_0m.p4p
+
+--- QUALITY SUMMARY ------------------------------------------------------------
+  Rint (XPREP, after scaling)     : 0.0499    → ✅✅ Excellent
+  Completeness (XPREP)            : 94.9 %    → ❌ Poor
+  Mean I/sigma (XPREP)            : 37.3      → ✅✅ Excellent
+  Resolution d_min                : 0.828 Å   → ✅ Good
+  Completeness (SAINT, mmm)       : 99.27 %   → ✅✅ Excellent
+  Average I/sigma (SAINT)         : 22.48     → ✅ Good
+  % reflections < 2 sigma (SAINT) : 9.18 %    → ✅✅ Excellent
+  Spot-shape correlation (SAINT)  : 0.838     → ✅ Good
+  Mosaicity (P4P)                 : 0.49°     → ✅ Good
+
+  Criteria:
+    Rint (XPREP, after scaling)       Excellent ≤ 0.05, Good ≤ 0.08, Fair ≤ 0.12
+    Completeness (XPREP)              Excellent ≥ 99, Good ≥ 98, Fair ≥ 95 %
+    Mean I/sigma (XPREP)              Excellent ≥ 20, Good ≥ 10, Fair ≥ 5
+    Resolution d_min                  sin(θmax)/λ ≥ 0.6 Å⁻¹ (d ≤ 0.833 Å)
+    Completeness (SAINT, mmm)         Excellent ≥ 99, Good ≥ 98, Fair ≥ 95 %
+    Average I/sigma (SAINT)           Excellent ≥ 25, Good ≥ 15, Fair ≥ 10
+    % reflections < 2 sigma (SAINT)   Excellent ≤ 10, Good ≤ 20, Fair ≤ 30 %
+    Spot-shape correlation (SAINT)    Excellent ≥ 0.9, Good ≥ 0.8, Fair ≥ 0.7
+    Mosaicity (P4P)                   Excellent ≤ 0.4, Good ≤ 0.5, Fair ≤ 0.6°
+    (values beyond the 'Fair' limit are rated Poor)
+  NOTE: Run(s) 2, 5, 8, 10, 16, 18, 22 have a raw Rsym above 2 x the median of
+        all runs: inspect these frames (see per-run table).
+  NOTE: The XPREP statistics count Friedel pairs as independent reflections
+        (4629 unique against 2452 in point group mmm for SAINT): the two
+        completeness values are not directly comparable.
+  NOTE: The lowest-resolution shell (18.89-3.38 Å) is only 81.7 % complete;
+        SAINT discarded 1787 spots exceeding the detector dynamic range
+        (overloads).
+  NOTE: Non-centrosymmetric space group: keep Friedel pairs unmerged for the
+        absolute structure.
+
+--- Chemical and crystal data --------------------------------------------------
+  Empirical formula                 : C29 H27 N2 P
+  Formula weight                    : 434.51 g/mol
+  Crystallisation solvent           : DCM petroleum ether
+  Crystal colour / habit            : colourless / prism
+  Crystal size (max x mid x min)    : 0.744 x 0.248 x 0.216 mm
+
+--- Unit cell and symmetry -----------------------------------------------------
+  Crystal system                    : orthorhombic
+  Space group                       : Pna2(1) (No. 33), non-centrosymmetric
+  Hall symbol / Laue group          : P 2c -2n / mmm
+  a, b, c (Å)                       : 9.4902(3), 12.9802(4), 18.8856(6)
+  α, β, γ (°)                       : 90, 90, 90
+  Volume (Å³)                       : 2326.43(12)
+  Z                                 : 4
+  Calculated density                : 1.241 g/cm³
+  Reflections used for cell         : 9697 (θ = 4.68 to 68.23°)
+
+--- Data collection ------------------------------------------------------------
+  Radiation                         : Cu Kα (λ = 1.54184 Å)
+  Generator settings                : 50 kV, 1 mA (50 W)
+  Temperature                       : 130.0 K
+  Measurement method                : ω and φ scans
+  Detector distance                 : 40.0 mm
+  Detector resolution               : 7.3910 pixels/mm
+  Number of runs                    : 26 (14 ω scans, 12 φ scans)
+  Total number of frames            : 5600
+  Frame width                       : 0.8 / 1°
+  Exposure time per frame           : 1 / 2 / 3 s
+  Total exposure time               : 3.02 h (10880 s)
+
+--- Reflections (XPREP, after scaling) -----------------------------------------
+  Reflections collected             : 56047
+  Reflections with I > 2σ(I)        : 50872 (90.8 %)
+  Unique reflections                : 4629
+  Redundancy                        : 11.34
+  θ max                             : 68.67°
+  Resolution d_min                  : 0.828 Å (sin θ/λ = 0.604 Å⁻¹)
+  Rint                              : 0.0499
+  Completeness                      : 94.9 %
+  Mean I/σ(I)                       : 37.29
+  Outer shell                       : 0.86-0.84 Å: completeness 89.0 %, I/σ 22.8, Rmerge 0.061
+
+--- Scaling and absorption correction ------------------------------------------
+  Program                           : SADABS-2016/2 - Bruker AXS area detector scaling and absorption correction
+  Correction type                   : Numerical Mu From Formula
+  Indexed crystal faces             : 6
+  T_min / T_max                     : 0.4775 / 0.6434
+  T_min/T_max ratio                 : 0.742
+
+--- Integration (SAINT, unscaled data) -----------------------------------------
+  Point group used for statistics   : mmm
+  Spots predicted                   : 73375
+  Spots integrated                  : 56344 (76.8 % of predicted)
+      excluded - Spots outside resolution limit: 1 (0.0 %)
+      excluded - Spots outside active detector area: 13912 (19.0 %)
+      excluded - Outside frame limits: 1052 (1.4 %)
+      excluded - Spots exceeding frame queue size: 3 (0.0 %)
+      excluded - Spots exceeding dynamic range: 1787 (2.4 %)
+  Rejected (poor spot shape)        : 297
+  Reflections written               : 56047
+  Spots with topped pixels          : 11
+  Average I/sigma                   : 22.48
+  % over "strong" threshold         : 61.5 %
+  % less than 2 sigma               : 9.18 %
+  % spanning more than 1 frame      : 55.3 %
+  Average spot-shape correlation    : 0.838
+  RMS positional errors X, Y, Z     : 0.27, 0.20, 0.15 pixel
+  Resolution limit                  : 0.828 Å
+  Unique reflections                : 2452 of 2470 possible
+  Completeness                      : 99.27 %
+  Redundancy                        : 22.86
+  Rsym, raw (all runs)              : 0.363
+  Rsym, raw (median of the runs)    : 0.277
+  Outer shell I/sigma, Rshell       : 17.09, 0.296
+  (Raw Rsym is computed before inter-run scaling and absorption correction;
+   it is given for information only - Rint after scaling is the quality criterion.)
+  Mosaicity (P4P MOSAIC record)     : 0.49° / 0.49°
+
+--- Per-run statistics (SAINT, unscaled data) ----------------------------------
+   Run  Axis    Width  Time  Frames   #Refl  %<2s    <I/s>    Rsym
+     1  Phi         1     1     180    1640  12.1    27.14   0.341
+     2  Phi         1     1     180    1683  49.9     4.78   6.482  <-- check
+     3  Omega     0.8     3     132    1666   8.0    24.00   0.159
+     4  Phi       0.8     3     290    3386   6.1    25.26   0.231
+     5  Omega     0.8     1     133    1351  13.3    15.38   0.725  <-- check
+     6  Omega     0.8     3     132    1693   6.9    29.04   0.334
+     7  Omega     0.8     1     117    1087   9.4    20.19   0.164
+     8  Omega     0.8     3     132    1712  12.7    11.64   2.202  <-- check
+     9  Omega     0.8     3     132    1700   6.6    26.86   0.249
+    10  Omega     0.8     3     132    1723   7.4    17.45   0.588  <-- check
+    11  Phi       0.8     2     450    4105   6.1    26.94   0.249
+    12  Omega     0.8     3     132    1681   6.1    27.76   0.270
+    13  Omega     0.8     3     132    1687   8.8    21.71   0.211
+    14  Phi       0.8     3     290    3463   6.9    23.69   0.321
+    15  Phi       0.8     1     244    2218   8.5    19.42   0.205
+    16  Omega     0.8     1     135    1505  13.6    13.86   0.910  <-- check
+    17  Phi       0.8     3     290    2706   5.2    29.21   0.344
+    18  Omega     0.8     3     132    1712  10.7    13.47   1.422  <-- check
+    19  Omega     0.8     3     132    1678   7.5    25.71   0.194
+    20  Phi       0.8     1     244    2220   8.5    19.63   0.192
+    21  Omega     0.8     3     132    1678   7.9    23.24   0.194
+    22  Omega     0.8     1     133    1336  11.0    15.14   0.672  <-- check
+    23  Phi       0.8     2     450    4572   6.3    25.88   0.320
+    24  Phi       0.8     1     450    3452   8.0    21.52   0.246
+    25  Phi       0.8     1     244    1679   6.4    24.15   0.271
+    26  Phi       0.8     1     450    2714   8.0    24.03   0.284
+  (width in °, time in s/frame; flagged: Rsym > 2 x median = 0.277)
+
+--- Merging statistics by resolution shell (XPREP, after scaling) --------------
+    Resolution (Å)   Unique  Compl.(%)  Redund.  <I/s>   Rmerge
+     18.89 - 3.38        82       81.7     5.99  30.54   0.0310
+      3.38 - 2.27       170       92.4    10.62  44.62   0.0412
+      2.27 - 1.82       226       96.5    12.23  50.07   0.0399
+      1.82 - 1.59       221      100.0    18.69  56.98   0.0467
+      1.59 - 1.44       236       98.3    18.27  51.75   0.0477
+      1.44 - 1.33       237       97.5    18.25  50.36   0.0502
+      1.33 - 1.26       205       98.0    17.34  49.09   0.0518
+      1.26 - 1.19       240      100.0    16.80  51.53   0.0496
+      1.19 - 1.14       213       92.0    15.30  45.02   0.0525
+      1.14 - 1.09       263       97.7    14.72  39.05   0.0609
+      1.09 - 1.05       226       98.2    12.51  35.65   0.0624
+      1.05 - 1.02       214       93.9    12.50  40.21   0.0578
+      1.02 - 0.99       222       94.1     9.85  29.67   0.0616
+      0.99 - 0.96       244       95.9     9.28  29.47   0.0637
+      0.96 - 0.94       201       96.5     7.71  27.81   0.0514
+      0.94 - 0.91       330       94.2     6.56  25.47   0.0573
+      0.91 - 0.89       222       94.1     6.84  26.70   0.0567
+      0.89 - 0.88       137       95.6     7.16  26.01   0.0509
+      0.88 - 0.86       258       91.9     5.91  23.30   0.0566
+      0.86 - 0.84       317       89.0     4.90  22.83   0.0611
+  --------------------------------------------------------------
+     18.89 - 0.83      4629       94.9    11.34  37.29   0.0499
+
+--- Software -------------------------------------------------------------------
+  Data collection                   : Bruker Instrument Service v8.5.0.27.Release
+  Cell refinement                   : SAINT V8.42 (Bruker AXS LLC, 2025)
+  Data reduction                    : SAINT V8.42 (Bruker AXS LLC, 2025)
+  Scaling / absorption correction   : SADABS-2016/2 - Bruker AXS area detector scaling and absorption correction
+
+================================================================================
+End of report
+================================================================================
