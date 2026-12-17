@@ -1,5 +1,7 @@
 # APEX6 Report : rapport expérimental pour les données Bruker APEX6 / SAINT
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333677.svg)](https://doi.org/10.5281/zenodo.25333677)
+
 *[English version: README.md](README.md)*
 
 Petite application qui lit les fichiers écrits par **Bruker APEX6** après une expérience de diffraction des rayons X sur monocristal et rassemble les valeurs utiles dans **un seul rapport texte** : données du cristal et de la maille, collecte, statistiques d'intégration et de fusion, et un résumé de la qualité.
@@ -112,6 +114,15 @@ Le résultat se trouve dans le dossier `dist`.
 - Le Rsym brut donné par SAINT est calculé avant la mise à l'échelle et la correction d'absorption. Il est affiché pour information et n'est pas noté ; le critère est le Rint après mise à l'échelle.
 - La signification de la seconde valeur de la ligne `MOSAIC` du fichier `.p4p` n'est pas documentée : les deux valeurs sont affichées, seule la première est notée.
 - L'application macOS ne fonctionne pas sur les Mac à processeur Intel. Utilisez le script Python, ou compilez l'application sur un tel Mac.
+
+
+## Comment citer
+
+Si vous utilisez cet outil dans vos travaux, merci de le citer :
+
+> Rousselin, Y. (2026). *APEX6 Report: experimental report for Bruker APEX6 / SAINT data* (version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25333677
+
+Ce DOI renvoie toujours vers la dernière version ; chaque version a aussi son propre DOI sur Zenodo. Le bouton **Cite this repository** de GitHub donne la même référence aux formats APA et BibTeX.
 
 ## Crédits
 

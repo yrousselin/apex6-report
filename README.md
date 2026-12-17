@@ -1,5 +1,7 @@
 # APEX6 Report: experimental report for Bruker APEX6 / SAINT data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333677.svg)](https://doi.org/10.5281/zenodo.25333677)
+
 *[Version française : LISEZMOI.md](LISEZMOI.md)*
 
 A small application that reads the files written by **Bruker APEX6** after a single-crystal X-ray diffraction experiment and gathers the useful numbers in **one plain-text report**: crystal and cell data, data collection, integration and merging statistics, and a quality summary.
@@ -112,6 +114,15 @@ The result is in the `dist` folder.
 - The raw Rsym given by SAINT is computed before scaling and absorption correction. It is printed for information and is not rated; Rint after scaling is the criterion.
 - The meaning of the second value of the `MOSAIC` record of the `.p4p` file is not documented: both values are printed, only the first one is rated.
 - The macOS application does not run on Macs with an Intel processor. Use the Python script, or build the application on such a Mac.
+
+
+## How to cite
+
+If you use this tool in your work, please cite it:
+
+> Rousselin, Y. (2026). *APEX6 Report: experimental report for Bruker APEX6 / SAINT data* (version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25333677
+
+This DOI always points to the latest version; each release also has its own DOI on Zenodo. The **Cite this repository** button on GitHub gives the same reference in APA and BibTeX formats.
 
 ## Credits
 
