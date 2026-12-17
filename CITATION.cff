@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "APEX6 Report: experimental report for Bruker APEX6 / SAINT data"
+abstract: "Application (macOS, Windows and Python script) that reads the files written by Bruker APEX6 / SAINT after a single-crystal X-ray diffraction experiment and gathers crystal and cell data, data collection, integration and merging statistics and a quality summary in one plain-text report."
+authors:
+  - family-names: Rousselin
+    given-names: Yoann
+    orcid: "https://orcid.org/0000-0002-6702-1303"
+    affiliation: "Institut de Chimie Moléculaire de l'Université de Bourgogne (ICMUB, UMR 6302 CNRS), Université Bourgogne Europe, Dijon, France"
+version: "1.0.0"
+date-released: "2026-12-17"
+license: MIT
+repository-code: "https://github.com/yrousselin/apex6-report"
+keywords:
+  - "crystallography"
+  - "single-crystal X-ray diffraction"
+  - "Bruker"
+  - "APEX6"
+  - "SAINT"
+  - "data reduction"
+  - "Python"
